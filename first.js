@@ -25,7 +25,7 @@ const student ={
     passingYear :2024,
     isPass : false,
 };
-student["fullname"]='preeti bhardwaj';
+//student["fullname"]='preeti bhardwaj';
 student["age"]=student['age']+4;
 console.log(student.rollno);
 
